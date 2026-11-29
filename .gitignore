@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+tfplan
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Your own values: never commit them
+terraform.tfvars
+*.auto.tfvars
+backend.hcl
+
+# Lab output
+build/
+out.json
+
+# OS
+.DS_Store
+Thumbs.db

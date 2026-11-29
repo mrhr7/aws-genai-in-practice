@@ -1,0 +1,33 @@
+{
+  "version": "0",
+  "source": "aws.cloudwatch",
+  "detail-type": "CloudWatch Alarm State Change",
+  "region": "us-east-1",
+  "time": "2026-11-27T12:52:00Z",
+  "detail": {
+    "alarmName": "checkout-5xx-high",
+    "state": {
+      "value": "ALARM",
+      "reason": "Threshold Crossed: 3 out of the last 3 datapoints [57.0, 49.0, 41.0] were greater than the threshold (10.0).",
+      "timestamp": "2026-11-27T12:52:00.000+0000"
+    },
+    "previousState": { "value": "OK" },
+    "configuration": {
+      "description": "HTTP 5xx responses from the checkout service, per minute",
+      "metrics": [
+        {
+          "id": "m1",
+          "metricStat": {
+            "metric": {
+              "namespace": "AWS/ApplicationELB",
+              "name": "HTTPCode_Target_5XX_Count",
+              "dimensions": { "TargetGroup": "targetgroup/checkout/6d0ecf831eec9f09" }
+            },
+            "period": 60,
+            "stat": "Sum"
+          }
+        }
+      ]
+    }
+  }
+}
