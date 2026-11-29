@@ -1,8 +1,16 @@
 # AWS GenAI in Practice
 
-Companion repository for the Udemy course **AWS GenAI in Practice**, which prepares you for the
-**AWS Certified Generative AI Developer – Professional (AIP-C01)** exam with real Amazon Bedrock and Amazon SageMaker
-AI work, not just slides.
+**Hands-on lab code and lecture resources for the AWS Certified Generative AI Developer – Professional (AIP-C01)
+exam.** Build Ops Copilot, an AI incident assistant on Amazon Bedrock, one lab at a time, with Terraform and Python.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+![Exam: AIP-C01](https://img.shields.io/badge/exam-AIP--C01-orange.svg)
+![Terraform 1.13+](https://img.shields.io/badge/terraform-1.13%2B-7B42BC.svg)
+![Region: us-east-1](https://img.shields.io/badge/region-us--east--1-informational.svg)
+
+This is the companion repository for the Udemy course **AWS GenAI in Practice**. The course teaches every domain of
+the exam with real Amazon Bedrock and Amazon SageMaker AI work in the AWS Console, not just slides. Every lab runs
+in your own sandbox account, and most cost less than a few cents.
 
 Here you'll find:
 
@@ -133,5 +141,12 @@ Bedrock, a public AWS case study.
 
 Lab code and lecture pages are generated from the same files that produce the videos, so they always match.
 Practice questions in the course are original scenarios; they are not, and never paraphrase, real exam questions.
+
+Found a problem, or did AWS change something? Please open an issue.
+
+## License
+
+The contents of this repository are released under the [MIT License](./LICENSE). The course videos, quizzes and
+practice test on Udemy are not part of this repository.
 
 Amazon Web Services, AWS, Amazon Bedrock and Amazon SageMaker are trademarks of Amazon.com, Inc. or its affiliates. This channel is not affiliated with or endorsed by AWS.
