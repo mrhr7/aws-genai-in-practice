@@ -1,4 +1,4 @@
-# 4.4 Advanced Retrieval: Chunking, Metadata Filters, Hybrid Search and Reranking
+# 4.5 Advanced Retrieval: Chunking, Metadata Filters, Hybrid Search and Reranking
 
 A knowledge base that returns a similar chunk isn't good enough: it has to return the right one. This lecture tunes retrieval with chunking, metadata, hybrid search and reranking, on a real knowledge base over Ops Copilot's runbooks and postmortems.
 

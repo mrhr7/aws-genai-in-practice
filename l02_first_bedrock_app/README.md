@@ -90,8 +90,8 @@ terraform destroy
 - [Retrieving configuration data without AWS AppConfig Agent - AWS AppConfig](https://docs.aws.amazon.com/appconfig/latest/userguide/about-data-plane.html)
 - [Using AWS AppConfig Agent with AWS Lambda - AWS AppConfig](https://docs.aws.amazon.com/appconfig/latest/userguide/appconfig-integration-lambda-extensions.html)
 - [Configuring AWS AppConfig deletion protection - AWS AppConfig](https://docs.aws.amazon.com/appconfig/latest/userguide/deletion-protection.html)
-- [Terraform Registry](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrock_inference_profile)
-- [Terraform Registry](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/appconfig_deployment)
+- [aws_bedrock_inference_profile resource (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrock_inference_profile)
+- [aws_appconfig_deployment resource (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/appconfig_deployment)
 - [Backend Type: s3 | Terraform | HashiCorp Developer](https://developer.hashicorp.com/terraform/language/backend/s3)
 - [Amazon Bedrock Pricing](https://aws.amazon.com/bedrock/pricing/)
 

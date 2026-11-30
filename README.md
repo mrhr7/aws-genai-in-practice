@@ -86,8 +86,9 @@ Bedrock, a public AWS case study.
 |---|---|---|
 | 4.1 | [Data Pipelines for FMs: Validation, Multimodal Data and PII](./m08_data_pipelines/) | Lecture |
 | 4.2 | [Embeddings and Vector Stores: S3 Vectors, OpenSearch, pgvector](./m09_embeddings_vector_stores/) | Lecture |
-| 4.3 | [Amazon Bedrock Knowledge Bases: Retrieval-Augmented Generation End to End](./m10_knowledge_bases/) | Lecture |
-| 4.4 | [Advanced Retrieval: Chunking, Metadata Filters, Hybrid Search and Reranking](./m11_advanced_retrieval/) | Lecture |
+| 4.3 | [Lab L03: Data Prep and Vectors: Comprehend PII, Data Automation, S3 Vectors](./l03_data_prep_vectors/) | 🧪 Lab |
+| 4.4 | [Amazon Bedrock Knowledge Bases: Retrieval-Augmented Generation End to End](./m10_knowledge_bases/) | Lecture |
+| 4.5 | [Advanced Retrieval: Chunking, Metadata Filters, Hybrid Search and Reranking](./m11_advanced_retrieval/) | Lecture |
 
 ### Section 5: Prompts, flows and agents
 

@@ -1,0 +1,67 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+6 0 obj
+<< /Length 956 >>
+stream
+BT /F2 18 Tf 60 762 Td (Postmortem: payments-api down after a deploy) Tj ET
+BT /F1 11 Tf 60 728 Td (Date: 2 September 2026. Duration: 35 minutes. Severity: SEV2.) Tj ET
+BT /F2 14 Tf 60 699 Td (Summary) Tj ET
+BT /F1 11 Tf 60 669 Td (A release of payments-api went into a crash loop. Pods restarted every few seconds and) Tj ET
+BT /F1 11 Tf 60 654 Td (checkout could not take payments for 35 minutes. No payment data was lost.) Tj ET
+BT /F2 14 Tf 60 625 Td (Timeline) Tj ET
+BT /F1 11 Tf 60 595 Td (09:12 The deploy pipeline released version 4.18 of payments-api.) Tj ET
+BT /F1 11 Tf 60 572 Td (09:14 The checkout error rate alarm fired. On-call engineer Priya Shah was paged on +1 206) Tj ET
+BT /F1 11 Tf 60 557 Td (555 0199.) Tj ET
+BT /F1 11 Tf 60 534 Td (09:31 Priya found that the new release expected an environment variable that was never set.) Tj ET
+BT /F1 11 Tf 60 511 Td (09:47 The pipeline rolled back to version 4.17, and checkout recovered.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> >>
+endobj
+8 0 obj
+<< /Length 876 >>
+stream
+BT /F2 14 Tf 60 762 Td (Root cause) Tj ET
+BT /F1 11 Tf 60 732 Td (Version 4.18 read the payment provider timeout from a new environment variable. The variable) Tj ET
+BT /F1 11 Tf 60 717 Td (was added to the staging config map, but not to production, so the service exited at start-) Tj ET
+BT /F1 11 Tf 60 702 Td (up.) Tj ET
+BT /F2 14 Tf 60 673 Td (What went well) Tj ET
+BT /F1 11 Tf 60 643 Td (The crash loop runbook told on-call to roll back first, which worked.) Tj ET
+BT /F2 14 Tf 60 614 Td (What we changed) Tj ET
+BT /F1 11 Tf 60 584 Td (The deploy pipeline now compares the config maps of staging and production before a release.) Tj ET
+BT /F1 11 Tf 60 569 Td (The service starts with a safe default timeout and logs a warning when the variable is) Tj ET
+BT /F1 11 Tf 60 554 Td (missing.) Tj ET
+BT /F1 11 Tf 60 531 Td (Contact for follow-up: priya.shah@example.com) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+0000001463 00000 n 
+0000001599 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+2526
+%%EOF

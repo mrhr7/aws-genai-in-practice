@@ -1,4 +1,4 @@
-# 4.3 Amazon Bedrock Knowledge Bases: Retrieval-Augmented Generation End to End
+# 4.4 Amazon Bedrock Knowledge Bases: Retrieval-Augmented Generation End to End
 
 A model can't answer questions about your own systems unless you give it your documents. In this lecture, you build a managed Amazon Bedrock knowledge base over four Ops Copilot runbooks and get answers back with citations.
 
