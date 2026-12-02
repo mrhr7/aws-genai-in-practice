@@ -89,6 +89,7 @@ Bedrock, a public AWS case study.
 | 4.3 | [Lab L03: Data Prep and Vectors: Comprehend PII, Data Automation, S3 Vectors](./l03_data_prep_vectors/) | 🧪 Lab |
 | 4.4 | [Amazon Bedrock Knowledge Bases: Retrieval-Augmented Generation End to End](./m10_knowledge_bases/) | Lecture |
 | 4.5 | [Advanced Retrieval: Chunking, Metadata Filters, Hybrid Search and Reranking](./m11_advanced_retrieval/) | Lecture |
+| 4.6 | [Lab L04: RAG Knowledge Base: S3 Vectors, Filters, Reranking, Sync](./l04_rag_knowledge_base/) | 🧪 Lab |
 
 ### Section 5: Prompts, flows and agents
 
