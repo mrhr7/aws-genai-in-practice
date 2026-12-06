@@ -101,7 +101,8 @@ Bedrock, a public AWS case study.
 | 5.4 | [AI Agents on AWS: Tools, Reasoning Traces and the AgentCore Harness](./m14_agents/) | Lecture |
 | 5.5 | [Lab L06: An Agent with Read-Only Tools: AgentCore Harness and Gateway](./l06_agent_tools/) | 🧪 Lab |
 | 5.6 | [Agentic AI with Strands Agents, MCP and Amazon Bedrock AgentCore](./m15_strands_mcp_agentcore/) | Lecture |
-| 5.7 | [Orchestration and Safeguards for AI Workflows with AWS Step Functions](./m16_orchestration_safeguards/) | Lecture |
+| 5.7 | [Lab L07: An Agent in Code on AgentCore Runtime, with AgentCore Memory](./l07_agent_runtime_memory/) | 🧪 Lab |
+| 5.8 | [Orchestration and Safeguards for AI Workflows with AWS Step Functions](./m16_orchestration_safeguards/) | Lecture |
 
 ### Section 6: APIs and enterprise integration
 
