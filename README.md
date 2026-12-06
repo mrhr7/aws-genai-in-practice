@@ -137,8 +137,9 @@ Bedrock, a public AWS case study.
 | # | Lecture | |
 |---|---|---|
 | 9.1 | [Evaluating GenAI Systems: Metrics, LLM-as-a-Judge, RAG and Agent Evaluation](./m26_evaluation/) | Lecture |
-| 9.2 | [Troubleshooting GenAI: Context Limits, API Errors and Retrieval](./m27_troubleshooting/) | Lecture |
-| 9.3 | [Capstone Architecture Review: Ops Copilot End to End](./m28_capstone_review/) | Lecture |
+| 9.2 | [Lab L12: LLM-as-a-Judge Evaluation of a Golden Set](./l12_evaluation/) | 🧪 Lab |
+| 9.3 | [Troubleshooting GenAI: Context Limits, API Errors and Retrieval](./m27_troubleshooting/) | Lecture |
+| 9.4 | [Capstone Architecture Review: Ops Copilot End to End](./m28_capstone_review/) | Lecture |
 
 ### Section 10: Exam preparation
 
