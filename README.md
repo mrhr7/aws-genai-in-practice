@@ -110,7 +110,8 @@ Bedrock, a public AWS case study.
 |---|---|---|
 | 6.1 | [Foundation Model API Integration: Sync, Async, Streaming, Resilience and Routing](./m17_fm_api_integration/) | Lecture |
 | 6.2 | [Enterprise Integration: Events, Legacy Systems, Identity, CI/CD](./m18_enterprise_integration/) | Lecture |
-| 6.3 | [Developer and Business Tools: Kiro, Q Developer, Amplify, Quick](./m19_developer_business_tools/) | Lecture |
+| 6.3 | [Lab L08: The AI Proposes, a Human Approves (Step Functions)](./l08_human_approval/) | 🧪 Lab |
+| 6.4 | [Developer and Business Tools: Kiro, Q Developer, Amplify, Quick](./m19_developer_business_tools/) | Lecture |
 
 ### Section 7: Safety, security and governance
 

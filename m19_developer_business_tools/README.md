@@ -1,4 +1,4 @@
-# 6.3 Developer and Business Tools: Kiro, Q Developer, Amplify, Quick
+# 6.4 Developer and Business Tools: Kiro, Q Developer, Amplify, Quick
 
 Some AWS tools help people build with generative AI faster; others bring it into everyday business work. This lecture shows which tool fits which job, and what changed in 2026.
 
