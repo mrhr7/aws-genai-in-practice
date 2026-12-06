@@ -118,8 +118,9 @@ Bedrock, a public AWS case study.
 | # | Lecture | |
 |---|---|---|
 | 7.1 | [Amazon Bedrock Guardrails: Content Filters, Prompt Attacks, PII and Grounding](./m20_guardrails_safety/) | Lecture |
-| 7.2 | [Data Security and Privacy: Private Endpoints, KMS and PII](./m21_data_security_privacy/) | Lecture |
-| 7.3 | [Governance and Responsible AI: Audit, Lineage and Model Cards](./m22_governance_responsible_ai/) | Lecture |
+| 7.2 | [Lab L09: A Guardrail for Ops Copilot (Bedrock Guardrails)](./l09_guardrails/) | 🧪 Lab |
+| 7.3 | [Data Security and Privacy: Private Endpoints, KMS and PII](./m21_data_security_privacy/) | Lecture |
+| 7.4 | [Governance and Responsible AI: Audit, Lineage and Model Cards](./m22_governance_responsible_ai/) | Lecture |
 
 ### Section 8: Cost, performance and monitoring
 
