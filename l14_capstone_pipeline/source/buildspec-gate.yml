@@ -1,0 +1,8 @@
+version: 0.2
+phases:
+  install:
+    commands:
+      - pip install --quiet --root-user-action=ignore --disable-pip-version-check boto3
+  build:
+    commands:
+      - python gate.py

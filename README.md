@@ -141,6 +141,7 @@ Bedrock, a public AWS case study.
 | 9.3 | [Troubleshooting GenAI: Context Limits, API Errors and Retrieval](./m27_troubleshooting/) | Lecture |
 | 9.4 | [Lab L13: Troubleshooting Bedrock Calls: Break It, Read It, Fix It](./l13_troubleshooting/) | 🧪 Lab |
 | 9.5 | [Capstone Architecture Review: Ops Copilot End to End](./m28_capstone_review/) | Lecture |
+| 9.6 | [Lab L14: Capstone: a Prompt Pipeline with a Quality Gate](./l14_capstone_pipeline/) | 🧪 Lab |
 
 ### Section 10: Exam preparation
 
