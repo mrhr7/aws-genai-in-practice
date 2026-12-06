@@ -130,6 +130,7 @@ Bedrock, a public AWS case study.
 | 8.1 | [Cost Optimization: Tokens, Model Tiers, Service Tiers, Caching](./m23_cost_optimization/) | Lecture |
 | 8.2 | [Performance Optimization: Latency, Throughput, Retrieval Speed](./m24_performance_optimization/) | Lecture |
 | 8.3 | [Monitoring GenAI: Invocation Logs, Metrics, Traces and Anomalies](./m25_monitoring_observability/) | Lecture |
+| 8.4 | [Lab L11: Invocation Logs, Dashboard and Prompt Caching](./l11_observe_cache/) | 🧪 Lab |
 
 ### Section 9: Evaluation, troubleshooting and the capstone review
 
