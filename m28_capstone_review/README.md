@@ -1,4 +1,4 @@
-# 9.3 Capstone Architecture Review: Ops Copilot End to End
+# 9.5 Capstone Architecture Review: Ops Copilot End to End
 
 This lecture puts the whole course together. It follows Ops Copilot's complete architecture request by request, reviews it against the Well-Architected Generative AI Lens, and maps every decision back to the lecture that taught it.
 

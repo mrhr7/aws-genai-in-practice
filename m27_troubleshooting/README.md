@@ -1,4 +1,4 @@
-# 9.2 Troubleshooting GenAI: Context Limits, API Errors and Retrieval
+# 9.3 Troubleshooting GenAI: Context Limits, API Errors and Retrieval
 
 Generative AI fails in its own ways: answers that are cut off, requests that are throttled, prompts that regress and retrieval that drifts. This lecture shows how to recognize and fix each failure, with a step-by-step diagnosis flow.
 

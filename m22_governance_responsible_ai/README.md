@@ -1,4 +1,4 @@
-# 7.3 Governance and Responsible AI: Audit, Lineage and Model Cards
+# 7.4 Governance and Responsible AI: Audit, Lineage and Model Cards
 
 Sooner or later someone will ask what your AI system did, why, and whether it was fair. This lecture builds the governance that lets you answer, from audit trails and lineage to model cards and fairness tests.
 

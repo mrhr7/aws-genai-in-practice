@@ -97,9 +97,12 @@ Bedrock, a public AWS case study.
 |---|---|---|
 | 5.1 | [Prompt Engineering and Amazon Bedrock Prompt Management](./m12_prompt_management/) | Lecture |
 | 5.2 | [Amazon Bedrock Flows and Conversational Systems](./m13_flows_conversations/) | Lecture |
-| 5.3 | [AI Agents on AWS: Tools, Reasoning Traces and the AgentCore Harness](./m14_agents/) | Lecture |
-| 5.4 | [Agentic AI with Strands Agents, MCP and Amazon Bedrock AgentCore](./m15_strands_mcp_agentcore/) | Lecture |
-| 5.5 | [Orchestration and Safeguards for AI Workflows with AWS Step Functions](./m16_orchestration_safeguards/) | Lecture |
+| 5.3 | [Lab L05: Prompt Management and Bedrock Flows: Versions and Aliases](./l05_prompts_flows/) | 🧪 Lab |
+| 5.4 | [AI Agents on AWS: Tools, Reasoning Traces and the AgentCore Harness](./m14_agents/) | Lecture |
+| 5.5 | [Lab L06: An Agent with Read-Only Tools: AgentCore Harness and Gateway](./l06_agent_tools/) | 🧪 Lab |
+| 5.6 | [Agentic AI with Strands Agents, MCP and Amazon Bedrock AgentCore](./m15_strands_mcp_agentcore/) | Lecture |
+| 5.7 | [Lab L07: An Agent in Code on AgentCore Runtime, with AgentCore Memory](./l07_agent_runtime_memory/) | 🧪 Lab |
+| 5.8 | [Orchestration and Safeguards for AI Workflows with AWS Step Functions](./m16_orchestration_safeguards/) | Lecture |
 
 ### Section 6: APIs and enterprise integration
 
@@ -107,15 +110,18 @@ Bedrock, a public AWS case study.
 |---|---|---|
 | 6.1 | [Foundation Model API Integration: Sync, Async, Streaming, Resilience and Routing](./m17_fm_api_integration/) | Lecture |
 | 6.2 | [Enterprise Integration: Events, Legacy Systems, Identity, CI/CD](./m18_enterprise_integration/) | Lecture |
-| 6.3 | [Developer and Business Tools: Kiro, Q Developer, Amplify, Quick](./m19_developer_business_tools/) | Lecture |
+| 6.3 | [Lab L08: The AI Proposes, a Human Approves (Step Functions)](./l08_human_approval/) | 🧪 Lab |
+| 6.4 | [Developer and Business Tools: Kiro, Q Developer, Amplify, Quick](./m19_developer_business_tools/) | Lecture |
 
 ### Section 7: Safety, security and governance
 
 | # | Lecture | |
 |---|---|---|
 | 7.1 | [Amazon Bedrock Guardrails: Content Filters, Prompt Attacks, PII and Grounding](./m20_guardrails_safety/) | Lecture |
-| 7.2 | [Data Security and Privacy: Private Endpoints, KMS and PII](./m21_data_security_privacy/) | Lecture |
-| 7.3 | [Governance and Responsible AI: Audit, Lineage and Model Cards](./m22_governance_responsible_ai/) | Lecture |
+| 7.2 | [Lab L09: A Guardrail for Ops Copilot (Bedrock Guardrails)](./l09_guardrails/) | 🧪 Lab |
+| 7.3 | [Data Security and Privacy: Private Endpoints, KMS and PII](./m21_data_security_privacy/) | Lecture |
+| 7.4 | [Governance and Responsible AI: Audit, Lineage and Model Cards](./m22_governance_responsible_ai/) | Lecture |
+| 7.5 | [Lab L10: A Private Path to Bedrock (VPC Endpoint, KMS, CloudTrail)](./l10_private_audit/) | 🧪 Lab |
 
 ### Section 8: Cost, performance and monitoring
 
@@ -124,14 +130,18 @@ Bedrock, a public AWS case study.
 | 8.1 | [Cost Optimization: Tokens, Model Tiers, Service Tiers, Caching](./m23_cost_optimization/) | Lecture |
 | 8.2 | [Performance Optimization: Latency, Throughput, Retrieval Speed](./m24_performance_optimization/) | Lecture |
 | 8.3 | [Monitoring GenAI: Invocation Logs, Metrics, Traces and Anomalies](./m25_monitoring_observability/) | Lecture |
+| 8.4 | [Lab L11: Invocation Logs, Dashboard and Prompt Caching](./l11_observe_cache/) | 🧪 Lab |
 
 ### Section 9: Evaluation, troubleshooting and the capstone review
 
 | # | Lecture | |
 |---|---|---|
 | 9.1 | [Evaluating GenAI Systems: Metrics, LLM-as-a-Judge, RAG and Agent Evaluation](./m26_evaluation/) | Lecture |
-| 9.2 | [Troubleshooting GenAI: Context Limits, API Errors and Retrieval](./m27_troubleshooting/) | Lecture |
-| 9.3 | [Capstone Architecture Review: Ops Copilot End to End](./m28_capstone_review/) | Lecture |
+| 9.2 | [Lab L12: LLM-as-a-Judge Evaluation of a Golden Set](./l12_evaluation/) | 🧪 Lab |
+| 9.3 | [Troubleshooting GenAI: Context Limits, API Errors and Retrieval](./m27_troubleshooting/) | Lecture |
+| 9.4 | [Lab L13: Troubleshooting Bedrock Calls: Break It, Read It, Fix It](./l13_troubleshooting/) | 🧪 Lab |
+| 9.5 | [Capstone Architecture Review: Ops Copilot End to End](./m28_capstone_review/) | Lecture |
+| 9.6 | [Lab L14: Capstone: a Prompt Pipeline with a Quality Gate](./l14_capstone_pipeline/) | 🧪 Lab |
 
 ### Section 10: Exam preparation
 

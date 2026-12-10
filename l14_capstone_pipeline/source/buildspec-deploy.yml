@@ -1,0 +1,6 @@
+version: 0.2
+phases:
+  build:
+    commands:
+      # the app reads its system prompt from this parameter
+      - aws ssm put-parameter --name /ops-copilot/system-prompt --type String --overwrite --value file://prompt.txt

@@ -1,0 +1,26 @@
+[
+  {
+    "question": "Checkout errors jumped five minutes after a payments-api deployment. What should we do first?",
+    "answer": "Check the error rate of payments-api and checkout-api on the payments dashboard. Because the errors started within 15 minutes of a deployment, roll back payments-api to the previous task definition with the deployment pipeline's rollback button, and don't edit the service by hand."
+  },
+  {
+    "question": "One of the two payment providers is failing. How do we move its traffic?",
+    "answer": "Set that provider's traffic weight to 0 in AppConfig, in the profile payments-routing. The other provider can carry all traffic for up to 6 hours."
+  },
+  {
+    "question": "The payments database writer has 950 connections. What does that mean, and what do we do?",
+    "answer": "More than 900 connections on the writer means connection exhaustion. Restart the oldest third of the payments-api tasks, one third at a time."
+  },
+  {
+    "question": "The refund queue holds 8,000 messages. Can we purge it to catch up?",
+    "answer": "No. Never purge the refund queue, because every message is a customer's money. Check the refunds-worker logs for errors, and if a provider throttles with HTTP 429, reduce the worker's concurrency in AppConfig from 20 to 10."
+  },
+  {
+    "question": "Replica lag on the payments database is 45 seconds. What's the risk, and what's the fix?",
+    "answer": "Above 30 seconds of replica lag, reads of recent payments can return stale data. Point reads to the writer with the feature flag payments-read-from-writer."
+  },
+  {
+    "question": "When is the postmortem due, and what must it contain?",
+    "answer": "Within two working days. It needs a timeline, the customer impact in minutes and failed payments, the root cause, and at most five action items with owners. It's blameless."
+  }
+]

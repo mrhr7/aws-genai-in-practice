@@ -1,4 +1,4 @@
-# 5.3 AI Agents on AWS: Tools, Reasoning Traces and the AgentCore Harness
+# 5.4 AI Agents on AWS: Tools, Reasoning Traces and the AgentCore Harness
 
 When the next step depends on what the last step found, a fixed flow isn't enough: you need an agent. This lecture explains how agents reason and call tools safely, covers what the exam asks about Bedrock Agents, and builds on its successor, the Amazon Bedrock AgentCore harness.
 

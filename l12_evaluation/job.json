@@ -1,0 +1,27 @@
+{
+  "jobName": "set by evaluate.sh",
+  "roleArn": "set by evaluate.sh",
+  "evaluationConfig": {
+    "automated": {
+      "datasetMetricConfigs": [
+        {
+          "taskType": "General",
+          "dataset": {"name": "golden", "datasetLocation": {"s3Uri": "set by evaluate.sh"}},
+          "metricNames": ["Builtin.Correctness", "Builtin.Completeness", "Builtin.Helpfulness"]
+        }
+      ],
+      "evaluatorModelConfig": {"bedrockEvaluatorModels": [{"modelIdentifier": "amazon.nova-pro-v1:0"}]}
+    }
+  },
+  "inferenceConfig": {
+    "models": [
+      {
+        "bedrockModel": {
+          "modelIdentifier": "amazon.nova-micro-v1:0",
+          "inferenceParams": "{\"inferenceConfig\": {\"maxTokens\": 200, \"temperature\": 0}}"
+        }
+      }
+    ]
+  },
+  "outputDataConfig": {"s3Uri": "set by evaluate.sh"}
+}
