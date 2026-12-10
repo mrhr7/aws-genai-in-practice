@@ -1,4 +1,4 @@
-# 5.4 Agentic AI with Strands Agents, MCP and Amazon Bedrock AgentCore
+# 5.6 Agentic AI with Strands Agents, MCP and Amazon Bedrock AgentCore
 
 Production agents live in code and share their tools. This lecture builds agents with Strands Agents, connects tools through the Model Context Protocol, and runs them on the Amazon Bedrock AgentCore services.
 

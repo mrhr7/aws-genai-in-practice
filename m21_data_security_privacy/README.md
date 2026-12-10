@@ -1,4 +1,4 @@
-# 7.2 Data Security and Privacy: Private Endpoints, KMS and PII
+# 7.3 Data Security and Privacy: Private Endpoints, KMS and PII
 
 Before a generative AI service goes live, the security team will ask where the data goes and who can reach it. This lecture answers those questions, from what Amazon Bedrock does with your prompts to private network paths, encryption and personal data.
 

@@ -1,4 +1,4 @@
-# 5.5 Orchestration and Safeguards for AI Workflows with AWS Step Functions
+# 5.8 Orchestration and Safeguards for AI Workflows with AWS Step Functions
 
 Models and agents need explicit control around them. This lecture uses AWS Step Functions to add stopping conditions, retries, fallbacks and human approval to an AI workflow, so that it fails safely instead of silently.
 
