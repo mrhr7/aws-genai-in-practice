@@ -12,6 +12,17 @@ This lecture puts the whole course together. It follows Ops Copilot's complete a
 **Exam focus:** AIP-C01 tasks 1.1 and 2.3  
 **Hands-on:** Lab L14 builds the capstone and its CI/CD pipeline.
 
+## Files
+
+- [`ops-copilot.drawio`](./ops-copilot.drawio)
+
+## Notes
+
+**Architecture diagram:** [`ops-copilot.drawio`](./ops-copilot.drawio) shows Ops Copilot end to end, the
+five steps of one request, and the Lab L14 delivery pipeline, with the official AWS Architecture Icons.
+Open it in the [draw.io](https://www.drawio.com/) desktop app or at [app.diagrams.net](https://app.diagrams.net/)
+to edit it or export it as PNG, SVG or PDF.
+
 ## Official documentation
 
 - [Content Domain 1: Foundation Model Integration, Data Management, and Compliance](https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01-domain1.html)
