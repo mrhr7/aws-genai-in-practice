@@ -15,6 +15,7 @@ This lecture puts the whole course together. It follows Ops Copilot's complete a
 ## Files
 
 - [`ops-copilot.drawio`](./ops-copilot.drawio)
+- [`ops-copilot.drawio.png`](./ops-copilot.drawio.png)
 
 ## Notes
 
