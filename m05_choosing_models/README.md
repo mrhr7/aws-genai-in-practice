@@ -4,11 +4,11 @@ Choose a foundation model on purpose, not by habit. This lecture compares models
 
 ## What you'll learn
 
-- How to compare models on modality, context window, latency, price and quality
-- The Amazon Bedrock Converse API: one request format for every model
-- Temperature, top P, top K, max tokens and stop sequences
-- Geographic and global cross-Region inference profiles
-- Switching models without code changes, with AWS AppConfig
+- How to compare models on modality, context window, latency, price, quality and Bedrock data privacy
+- The Amazon Bedrock Converse API vs InvokeModel: one request format, stop reasons and model-only fields
+- How temperature, top P, top K, max tokens and stop sequences work together
+- System-defined vs application inference profiles (geographic and global cross-Region inference)
+- Switching models without code changes using AWS AppConfig gradual rollouts and rollback
 
 **Exam focus:** AIP-C01 tasks 1.2, 1.3 and 4.2  
 **Hands-on:** Lab L02 builds your first Amazon Bedrock application with Terraform.

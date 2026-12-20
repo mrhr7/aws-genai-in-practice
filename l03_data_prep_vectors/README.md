@@ -1,6 +1,6 @@
 # 4.3 Lab L03: Data Prep and Vectors: Comprehend PII, Data Automation, S3 Vectors
 
-The hands-on lab for lectures M08 and M09. Ops Copilot gets its knowledge: runbooks and postmortems go through a real ingest pipeline that validates them, reads a PDF with Amazon Bedrock Data Automation, masks personal data with Amazon Comprehend, and stores Titan embeddings in an Amazon S3 Vectors index. Then we search it by meaning, with a metadata filter. About two cents per run.
+The hands-on lab for the lectures "Data Pipelines for FMs" and "Embeddings and Vector Stores". Ops Copilot gets its knowledge: runbooks and postmortems go through a real ingest pipeline that validates them, reads a PDF with Amazon Bedrock Data Automation, masks personal data with Amazon Comprehend, and stores Titan embeddings in an Amazon S3 Vectors index. Then we search it by meaning, with a metadata filter. About two cents per run.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The hands-on lab for lectures M08 and M09. Ops Copilot gets its knowledge: runbo
 
 **Exam focus:** AIP-C01 tasks 1.3, 1.4, 1.5 and 3.2  
 **Cost:** about $0.02 per run; destroyed at the end of the lab  
-**Hands-on:** Builds on lectures M08 and M09.
+**Hands-on:** Builds on the lectures "Data Pipelines for FMs" and "Embeddings and Vector Stores".
 
 ## Files
 

@@ -1,6 +1,6 @@
 # 4.6 Lab L04: RAG Knowledge Base: S3 Vectors, Filters, Reranking, Sync
 
-The hands-on lab for lectures M10 and M11. We build the knowledge base from M11 with Terraform: an Amazon Bedrock knowledge base on an Amazon S3 Vectors index, fed by runbooks and postmortems with metadata files. Then we query it with the Retrieve and RetrieveAndGenerate APIs, filter by metadata, rerank, and watch an answer go stale until we sync. About two cents per run.
+The hands-on lab for the lectures "Amazon Bedrock Knowledge Bases" and "Advanced Retrieval". We build the knowledge base from the second one with Terraform: an Amazon Bedrock knowledge base on an Amazon S3 Vectors index, fed by runbooks and postmortems with metadata files. Then we query it with the Retrieve and RetrieveAndGenerate APIs, filter by metadata, rerank, and watch an answer go stale until we sync. About two cents per run.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The hands-on lab for lectures M10 and M11. We build the knowledge base from M11 
 
 **Exam focus:** AIP-C01 tasks 1.4 and 1.5  
 **Cost:** about $0.02 per run; destroyed at the end of the lab  
-**Hands-on:** Builds on lectures M10 and M11.
+**Hands-on:** Builds on the lectures "Amazon Bedrock Knowledge Bases" and "Advanced Retrieval".
 
 ## Files
 
@@ -74,7 +74,7 @@ terraform apply                                # uploads the changed runbook
 bash answer.sh "how do I roll back payments-api?"   # still the old command
 bash sync.sh                                   # 1 modified document
 bash answer.sh "how do I roll back payments-api?"   # the new command
-git checkout docs/payments-api-crash-loop.md   # put the runbook back
+sed -i 's/--to last-known-good/--to previous/' docs/payments-api-crash-loop.md   # put the runbook back
 ```
 
 Clean up:

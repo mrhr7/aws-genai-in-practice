@@ -1,6 +1,6 @@
 # 2.3 Lab L01: Terraform Sandbox Guardrails: Budgets, Alerts, State
 
-The hands-on lab for lectures M02 and M03. You write the Terraform for the guards that every later lab relies on, apply it to your sandbox account, break it on purpose, and check the result with the AWS CLI and in the console. Running cost: effectively zero per month.
+The hands-on lab for the lectures "AWS Budgets, Cost Anomaly Detection and Spend Limits for GenAI" and "Sandbox Account". You write the Terraform for the guards that every later lab relies on, apply it to your sandbox account, break it on purpose, and check the result with the AWS CLI and in the console. Running cost: effectively zero per month.
 
 ## What you'll learn
 

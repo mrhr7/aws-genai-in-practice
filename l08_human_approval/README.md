@@ -1,6 +1,6 @@
 # 6.3 Lab L08: The AI Proposes, a Human Approves (Step Functions)
 
-The hands-on lab for lectures M16 and M17. We build Ops Copilot's incident workflow with Terraform: an API receives each alarm, a Step Functions workflow asks a Bedrock model to propose an action, and the workflow acts on it. An alarm with a hidden instruction shows why that's dangerous. Then we add a human approval step with a task token, and the same alarm stops at a person who can say no.
+The hands-on lab for the lectures "Orchestration and Safeguards for AI Workflows with AWS Step Functions" and "Foundation Model API Integration". We build Ops Copilot's incident workflow with Terraform: an API receives each alarm, a Step Functions workflow asks a Bedrock model to propose an action, and the workflow acts on it. An alarm with a hidden instruction shows why that's dangerous. Then we add a human approval step with a task token, and the same alarm stops at a person who can say no.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The hands-on lab for lectures M16 and M17. We build Ops Copilot's incident workf
 
 **Exam focus:** AIP-C01 tasks 2.1 and 2.4  
 **Cost:** under a cent per run; destroyed at the end of the lab  
-**Hands-on:** Builds on lectures M16 and M17.
+**Hands-on:** Builds on the lectures "Orchestration and Safeguards for AI Workflows with AWS Step Functions" and "Foundation Model API Integration".
 
 ## Files
 
@@ -90,12 +90,12 @@ terraform destroy
 
 - [Invoke and customize Amazon Bedrock models with Step Functions](https://docs.aws.amazon.com/step-functions/latest/dg/connect-bedrock.html)
 - [Discover service integration patterns in Step Functions - AWS Step Functions](https://docs.aws.amazon.com/step-functions/latest/dg/connect-to-resource.html)
-- [Transforming data (docs.aws.amazon.com)](https://docs.aws.amazon.com/step-functions/latest/dg/transforming-data.html)
-- [Workflow variables (docs.aws.amazon.com)](https://docs.aws.amazon.com/step-functions/latest/dg/workflow-variables.html)
+- [Transforming data with JSONata in Step Functions - AWS Step Functions](https://docs.aws.amazon.com/step-functions/latest/dg/transforming-data.html)
+- [Passing data between states with variables - AWS Step Functions](https://docs.aws.amazon.com/step-functions/latest/dg/workflow-variables.html)
 - [Handling errors in Step Functions workflows - AWS Step Functions](https://docs.aws.amazon.com/step-functions/latest/dg/concepts-error-handling.html)
-- [Http api develop integrations aws services reference (docs.aws.amazon.com)](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-develop-integrations-aws-services-reference.html)
-- [Prompt injection (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-injection.html)
-- [Sfn state machine (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/sfn_state_machine)
+- [Integration subtype reference - Amazon API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/http-api-develop-integrations-aws-services-reference.html)
+- [Prompt injection security - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-injection.html)
+- [aws_sfn_state_machine (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/sfn_state_machine)
 
 ---
 [Back to the course index](../README.md)

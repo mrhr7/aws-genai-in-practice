@@ -1,6 +1,6 @@
 # 9.2 Lab L12: LLM-as-a-Judge Evaluation of a Golden Set
 
-The hands-on lab for lecture M26. We write a golden set of six incident questions with the answers our runbook gives, and build it with Terraform, in two prompt versions: the question alone, and the question with the runbook. Two Amazon Bedrock evaluation jobs let Nova Pro judge Nova Micro's answers, and the reports show, in numbers, which version is better.
+The hands-on lab for the lecture "Evaluating GenAI Systems". We write a golden set of six incident questions with the answers our runbook gives, and build it with Terraform, in two prompt versions: the question alone, and the question with the runbook. Two Amazon Bedrock evaluation jobs let Nova Pro judge Nova Micro's answers, and the reports show, in numbers, which version is better.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The hands-on lab for lecture M26. We write a golden set of six incident question
 
 **Exam focus:** AIP-C01 task 5.1  
 **Cost:** a few cents per run (judge tokens); destroyed at the end of the lab  
-**Hands-on:** Builds on lecture M26.
+**Hands-on:** Builds on the lecture "Evaluating GenAI Systems".
 
 ## Files
 
@@ -77,11 +77,11 @@ terraform destroy
 ## Official documentation
 
 - [Evaluate model performance using another LLM as a judge - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/evaluation-judge.html)
-- [Model evaluation prompt datasets judge (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/model-evaluation-prompt-datasets-judge.html)
-- [Model evaluation metrics llm as a judge (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/model-evaluation-metrics-llm-as-a-judge.html)
-- [Model evaluation type judge reports (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/model-evaluation-type-judge-reports.html)
-- [Judge service roles (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/judge-service-roles.html)
-- [API CreateEvaluationJob (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_CreateEvaluationJob.html)
+- [Create a prompt dataset for a model evaluation job that uses a model as judge](https://docs.aws.amazon.com/bedrock/latest/userguide/model-evaluation-prompt-datasets-judge.html)
+- [Metrics for LLM-as-a-judge model evaluation - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-evaluation-metrics-llm-as-a-judge.html)
+- [Reports of LLM-as-a-judge model evaluation jobs - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-evaluation-type-judge-reports.html)
+- [Required service role permissions for creating a model evaluation job that uses…](https://docs.aws.amazon.com/bedrock/latest/userguide/judge-service-roles.html)
+- [CreateEvaluationJob - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_CreateEvaluationJob.html)
 
 ---
 [Back to the course index](../README.md)
