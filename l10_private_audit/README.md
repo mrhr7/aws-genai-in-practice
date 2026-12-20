@@ -1,6 +1,6 @@
 # 7.5 Lab L10: A Private Path to Bedrock (VPC Endpoint, KMS, CloudTrail)
 
-The hands-on lab for lectures M21 and M22. We move Ops Copilot's ask function into a private subnet with no route to the internet, and watch it fail to reach Bedrock. Then we add an interface VPC endpoint with an endpoint policy that allows only one model, encrypt the function's logs with our own KMS key, and read the audit trail of every call in CloudTrail.
+The hands-on lab for the lectures "Data Security and Privacy" and "Governance and Responsible AI". We move Ops Copilot's ask function into a private subnet with no route to the internet, and watch it fail to reach Bedrock. Then we add an interface VPC endpoint with an endpoint policy that allows only one model, encrypt the function's logs with our own KMS key, and read the audit trail of every call in CloudTrail.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The hands-on lab for lectures M21 and M22. We move Ops Copilot's ask function in
 
 **Exam focus:** AIP-C01 tasks 3.2 and 3.3  
 **Cost:** a few cents per run (the interface endpoint bills by the hour); destroyed at the end of the lab  
-**Hands-on:** Builds on lectures M21 and M22.
+**Hands-on:** Builds on the lectures "Data Security and Privacy" and "Governance and Responsible AI".
 
 ## Files
 
@@ -83,13 +83,13 @@ terraform destroy
 
 - [Interface VPC endpoints (AWS PrivateLink) for Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/vpc-interface-endpoints.html)
 - [Control access to VPC endpoints using endpoint policies](https://docs.aws.amazon.com/vpc/latest/privatelink/vpc-endpoints-access.html)
-- [Privatelink access aws services (docs.aws.amazon.com)](https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-access-aws-services.html)
-- [Configuration vpc (docs.aws.amazon.com)](https://docs.aws.amazon.com/lambda/latest/dg/configuration-vpc.html)
-- [Encrypt log data kms (docs.aws.amazon.com)](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/encrypt-log-data-kms.html)
-- [Key policies (docs.aws.amazon.com)](https://docs.aws.amazon.com/kms/latest/developerguide/key-policies.html)
+- [Access AWS services through AWS PrivateLink - Amazon Virtual Private Cloud](https://docs.aws.amazon.com/vpc/latest/privatelink/privatelink-access-aws-services.html)
+- [Giving Lambda Event Functions access to resources in an Amazon VPC - AWS Lambda](https://docs.aws.amazon.com/lambda/latest/dg/configuration-vpc.html)
+- [Encrypt log data in CloudWatch Logs using AWS Key Management Service](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/encrypt-log-data-kms.html)
+- [Key policies in AWS KMS - AWS Key Management Service](https://docs.aws.amazon.com/kms/latest/developerguide/key-policies.html)
 - [Monitor Amazon Bedrock API calls using CloudTrail - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/logging-using-cloudtrail.html)
 - [Working with CloudTrail event history - AWS CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html)
-- [Vpc endpoint (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/vpc_endpoint)
+- [aws_vpc_endpoint (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/vpc_endpoint)
 
 ---
 [Back to the course index](../README.md)

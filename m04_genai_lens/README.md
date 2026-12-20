@@ -15,6 +15,7 @@ Design before you build. This lecture walks through the AWS Well-Architected Gen
 ## Files
 
 - [`genai-lens-review.md`](./genai-lens-review.md)
+- [`generative-ai-lens.json`](./generative-ai-lens.json)
 
 ## Official documentation
 

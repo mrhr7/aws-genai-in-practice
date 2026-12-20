@@ -1,6 +1,6 @@
 # 9.4 Lab L13: Troubleshooting Bedrock Calls: Break It, Read It, Fix It
 
-The hands-on lab for lecture M27. We break Ops Copilot on purpose, four times, and fix it each time. Too much context, an output limit that cuts the answer off, a tool schema Bedrock rejects, and an IAM policy that denies a cross-Region inference profile. Every drill starts from the real error message.
+The hands-on lab for the lecture "Troubleshooting GenAI". We break Ops Copilot on purpose, four times, and fix it each time. Too much context, an output limit that cuts the answer off, a tool schema Bedrock rejects, and an IAM policy that denies a cross-Region inference profile. Every drill starts from the real error message.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The hands-on lab for lecture M27. We break Ops Copilot on purpose, four times, a
 
 **Exam focus:** AIP-C01 task 5.2  
 **Cost:** less than a cent per run (a few small Nova Micro calls); destroyed at the end of the lab  
-**Hands-on:** Builds on lecture M27.
+**Hands-on:** Builds on the lecture "Troubleshooting GenAI".
 
 ## Files
 
@@ -67,8 +67,8 @@ Clean up: `terraform destroy`.
 ## Official documentation
 
 - [Troubleshooting Amazon Bedrock API Error Codes - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/troubleshooting-api-error-codes.html)
-- [Conversation inference call (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference-call.html)
-- [Tool use inference call (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/tool-use-inference-call.html)
+- [Using the Converse API (moved) - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/conversation-inference-call.html)
+- [Call a tool with the Converse API or InvokeModel - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/tool-use-inference-call.html)
 - [Route model inference requests across AWS Regions with cross-Region inference](https://docs.aws.amazon.com/bedrock/latest/userguide/cross-region-inference.html)
 - [Prerequisites for inference profiles - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles-prereq.html)
 - [Converse - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html)

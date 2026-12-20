@@ -1,6 +1,6 @@
 # 3.3 Lab L02: First Bedrock App: Converse, AppConfig, Inference Profile
 
-The hands-on lab for lecture M05. Ops Copilot makes its first Amazon Bedrock call: a Lambda function turns a CloudWatch alarm into a three-line summary for the on-call engineer. The model ID lives in AWS AppConfig, so you switch models without a redeploy, and an IAM policy decides which models are allowed. One run costs less than a cent.
+The hands-on lab for the lecture "Choosing Models on Bedrock". Ops Copilot makes its first Amazon Bedrock call: a Lambda function turns a CloudWatch alarm into a three-line summary for the on-call engineer. The model ID lives in AWS AppConfig, so you switch models without a redeploy, and an IAM policy decides which models are allowed. One run costs less than a cent.
 
 ## What you'll learn
 

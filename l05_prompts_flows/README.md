@@ -1,6 +1,6 @@
 # 5.3 Lab L05: Prompt Management and Bedrock Flows: Versions and Aliases
 
-The hands-on lab for lectures M12 and M13. We build Ops Copilot's alert-triage flow: three prompts in Amazon Bedrock Prompt Management and a flow that pages for an outage and opens a ticket for everything else. We test it in the console, release it with an alias, and break production with a one-word typo. Then we fix the release process with prompt versions, so the same typo can't reach production again.
+The hands-on lab for the lectures "Prompt Engineering and Amazon Bedrock Prompt Management" and "Amazon Bedrock Flows and Conversational Systems". We build Ops Copilot's alert-triage flow: three prompts in Amazon Bedrock Prompt Management and a flow that pages for an outage and opens a ticket for everything else. We test it in the console, release it with an alias, and break production with a one-word typo. Then we fix the release process with prompt versions, so the same typo can't reach production again.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The hands-on lab for lectures M12 and M13. We build Ops Copilot's alert-triage f
 
 **Exam focus:** AIP-C01 task 1.6  
 **Cost:** under one cent per run; destroyed at the end of the lab  
-**Hands-on:** Builds on lectures M12 and M13.
+**Hands-on:** Builds on the lectures "Prompt Engineering and Amazon Bedrock Prompt Management" and "Amazon Bedrock Flows and Conversational Systems".
 
 ## Files
 
@@ -93,16 +93,16 @@ terraform destroy
 ## Official documentation
 
 - [Construct and store reusable prompts with Prompt management in Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-management.html)
-- [Prompt management create (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-management-create.html)
+- [Create a prompt using Prompt management - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-management-create.html)
 - [Deploy a prompt to your application using versions in Prompt management](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-management-deploy.html)
 - [Build an end-to-end generative AI workflow with Amazon Bedrock Flows](https://docs.aws.amazon.com/bedrock/latest/userguide/flows.html)
 - [Node types for your flow - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/flows-nodes.html)
 - [Deploy a flow to your application using versions and aliases - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/flows-deploy.html)
 - [Track each step in your flow by viewing its trace in Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/flows-trace.html)
-- [Flows permissions (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/flows-permissions.html)
-- [API agent runtime InvokeFlow (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_agent-runtime_InvokeFlow.html)
-- [Bedrockagent prompt (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagent_prompt)
-- [Bedrockagent flow (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagent_flow)
+- [Create a service role for Amazon Bedrock Flows in Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/flows-permissions.html)
+- [InvokeFlow - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_agent-runtime_InvokeFlow.html)
+- [aws_bedrockagent_prompt (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagent_prompt)
+- [aws_bedrockagent_flow (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagent_flow)
 
 ---
 [Back to the course index](../README.md)

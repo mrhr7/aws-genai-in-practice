@@ -1,6 +1,6 @@
 # 5.7 Lab L07: An Agent in Code on AgentCore Runtime, with AgentCore Memory
 
-The hands-on lab for lecture M15. We write Ops Copilot's chat agent in Python with Strands Agents, package it, and host it on Amazon Bedrock AgentCore Runtime with Terraform. In the console, we test a conversation with a session ID, stop the session, and watch the agent forget everything. Then we add AgentCore Memory, and the conversation survives.
+The hands-on lab for the lecture "Agentic AI with Strands Agents, MCP and Amazon Bedrock AgentCore". We write Ops Copilot's chat agent in Python with Strands Agents, package it, and host it on Amazon Bedrock AgentCore Runtime with Terraform. In the console, we test a conversation with a session ID, stop the session, and watch the agent forget everything. Then we add AgentCore Memory, and the conversation survives.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The hands-on lab for lecture M15. We write Ops Copilot's chat agent in Python wi
 
 **Exam focus:** AIP-C01 task 2.1  
 **Cost:** a few cents per run; destroyed at the end of the lab  
-**Hands-on:** Builds on lecture M15.
+**Hands-on:** Builds on the lecture "Agentic AI with Strands Agents, MCP and Amazon Bedrock AgentCore".
 
 ## Files
 
@@ -93,14 +93,14 @@ aws logs delete-log-group --log-group-name "$(aws logs describe-log-groups \
 
 ## Official documentation
 
-- [Agents tools runtime (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html)
-- [Runtime sessions (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-sessions.html)
-- [Runtime get started code deploy python (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-get-started-code-deploy-python.html)
+- [Host agent or tools with Amazon Bedrock AgentCore Runtime](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/agents-tools-runtime.html)
+- [Use isolated sessions for agents - Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-sessions.html)
+- [Direct code deployment for Python - Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/runtime-get-started-code-deploy-python.html)
 - [Add memory to your Amazon Bedrock AgentCore agent - Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/memory.html)
-- [Strands sdk memory (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/strands-sdk-memory.html)
+- [Strands Agents SDK - Amazon Bedrock AgentCore](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/strands-sdk-memory.html)
 - [Strands Agents | The open source toolkit for production AI agents](https://strandsagents.com/latest/)
-- [Bedrockagentcore agent runtime (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagentcore_agent_runtime)
-- [Bedrockagentcore memory (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagentcore_memory)
+- [aws_bedrockagentcore_agent_runtime (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagentcore_agent_runtime)
+- [aws_bedrockagentcore_memory (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagentcore_memory)
 
 ---
 [Back to the course index](../README.md)

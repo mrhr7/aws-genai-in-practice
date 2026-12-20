@@ -1,6 +1,6 @@
 # 8.4 Lab L11: Invocation Logs, Dashboard and Prompt Caching
 
-The hands-on lab for lectures M23, M24 and M25. We turn on Amazon Bedrock model invocation logging, tag every model call with the investigation it belongs to, and count the tokens of each investigation with a saved Logs Insights query. Then we add a prompt cache point after Ops Copilot's long runbook, and watch most of the input tokens move to the cache, in the terminal, in the logs and on a CloudWatch dashboard.
+The hands-on lab for the lectures "Cost Optimization", "Performance Optimization" and "Monitoring GenAI". We turn on Amazon Bedrock model invocation logging, tag every model call with the investigation it belongs to, and count the tokens of each investigation with a saved Logs Insights query. Then we add a prompt cache point after Ops Copilot's long runbook, and watch most of the input tokens move to the cache, in the terminal, in the logs and on a CloudWatch dashboard.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The hands-on lab for lectures M23, M24 and M25. We turn on Amazon Bedrock model 
 
 **Exam focus:** AIP-C01 tasks 4.1 and 4.3  
 **Cost:** a fraction of a cent per run; destroyed at the end of the lab  
-**Hands-on:** Builds on lectures M23, M24 and M25.
+**Hands-on:** Builds on the lectures "Cost Optimization", "Performance Optimization" and "Monitoring GenAI".
 
 ## Files
 
@@ -78,12 +78,12 @@ terraform destroy
 
 - [Monitor model invocation using CloudWatch Logs and Amazon S3 - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/model-invocation-logging.html)
 - [Prompt caching for faster model inference - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-caching.html)
-- [Monitoring (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/monitoring.html)
+- [Monitor the bedrock-runtime endpoint - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/monitoring.html)
 - [Converse - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html)
-- [AnalyzingLogData (docs.aws.amazon.com)](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/AnalyzingLogData.html)
-- [CWL QuerySyntax (docs.aws.amazon.com)](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_QuerySyntax.html)
-- [CloudWatch Dashboards (docs.aws.amazon.com)](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Dashboards.html)
-- [Bedrock model invocation logging configuration (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrock_model_invocation_logging_configuration)
+- [Analyzing log data with CloudWatch Logs Insights - Amazon CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/AnalyzingLogData.html)
+- [CloudWatch Logs Insights language query syntax - Amazon CloudWatch Logs](https://docs.aws.amazon.com/AmazonCloudWatch/latest/logs/CWL_QuerySyntax.html)
+- [Using Amazon CloudWatch dashboards - Amazon CloudWatch](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/CloudWatch_Dashboards.html)
+- [aws_bedrock_model_invocation_logging_configuration (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrock_model_invocation_logging_configuration)
 
 ---
 [Back to the course index](../README.md)

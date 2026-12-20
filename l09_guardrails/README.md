@@ -1,6 +1,6 @@
 # 7.2 Lab L09: A Guardrail for Ops Copilot (Bedrock Guardrails)
 
-The hands-on lab for lecture M20. Ops Copilot answers questions from a runbook, and the runbook holds things nobody should see in a chat: the on-call engineer's phone number and email, and a database access token. We ask Ops Copilot for them, and it hands them over. Then we build a Bedrock guardrail with Terraform, test it in the console, and ask the same questions through it.
+The hands-on lab for the lecture "Amazon Bedrock Guardrails". Ops Copilot answers questions from a runbook, and the runbook holds things nobody should see in a chat: the on-call engineer's phone number and email, and a database access token. We ask Ops Copilot for them, and it hands them over. Then we build a Bedrock guardrail with Terraform, test it in the console, and ask the same questions through it.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The hands-on lab for lecture M20. Ops Copilot answers questions from a runbook, 
 
 **Exam focus:** AIP-C01 task 3.1  
 **Cost:** under a cent per run; destroyed at the end of the lab  
-**Hands-on:** Builds on lecture M20.
+**Hands-on:** Builds on the lecture "Amazon Bedrock Guardrails".
 
 ## Files
 
@@ -81,15 +81,15 @@ terraform destroy
 ## Official documentation
 
 - [Detect and filter harmful content by using Amazon Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html)
-- [Guardrails components (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-components.html)
+- [Create your guardrail - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-components.html)
 - [Detect prompt attacks with Amazon Bedrock Guardrails - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-prompt-attack.html)
-- [Guardrails denied topics (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-denied-topics.html)
-- [Guardrails sensitive filters (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-sensitive-filters.html)
-- [Guardrails versions create manage (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-versions-create-manage.html)
-- [Guardrails use converse api (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-use-converse-api.html)
-- [Guardrails test (docs.aws.amazon.com)](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-test.html)
-- [Bedrock guardrail (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrock_guardrail)
-- [Bedrock guardrail version (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrock_guardrail_version)
+- [Block denied topics to help remove harmful content - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-denied-topics.html)
+- [Remove PII from conversations by using sensitive information filters](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-sensitive-filters.html)
+- [Create and manage guardrail versions - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-versions-create-manage.html)
+- [Include a guardrail with the Converse API - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-use-converse-api.html)
+- [Test your guardrail - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-test.html)
+- [aws_bedrock_guardrail (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrock_guardrail)
+- [aws_bedrock_guardrail_version (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrock_guardrail_version)
 
 ---
 [Back to the course index](../README.md)

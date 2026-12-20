@@ -1,6 +1,6 @@
 # 5.5 Lab L06: An Agent with Read-Only Tools: AgentCore Harness and Gateway
 
-The hands-on lab for lecture M14. We build Ops Copilot's first agent with Terraform: two read-only tools in a Lambda function, published as MCP tools through Amazon Bedrock AgentCore Gateway, and an AgentCore harness that uses them. In the console, we read the agent's trace, see it jump to the wrong conclusion, and fix it with better instructions. Then we call it from code, and ask it to do something it must not do.
+The hands-on lab for the lecture "AI Agents on AWS". We build Ops Copilot's first agent with Terraform: two read-only tools in a Lambda function, published as MCP tools through Amazon Bedrock AgentCore Gateway, and an AgentCore harness that uses them. In the console, we read the agent's trace, see it jump to the wrong conclusion, and fix it with better instructions. Then we call it from code, and ask it to do something it must not do.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The hands-on lab for lecture M14. We build Ops Copilot's first agent with Terraf
 
 **Exam focus:** AIP-C01 tasks 2.1 and 3.4  
 **Cost:** a few cents per run; destroyed at the end of the lab  
-**Hands-on:** Builds on lecture M14.
+**Hands-on:** Builds on the lecture "AI Agents on AWS".
 
 ## Files
 
@@ -95,9 +95,9 @@ aws logs delete-log-group --log-group-name "$(aws logs describe-log-groups \
 - [Observability, audit logging, and tracing for your agents](https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/observability.html)
 - [Use a tool to complete an Amazon Bedrock model response - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/tool-use.html)
 - [What is the Model Context Protocol (MCP)? - Model Context Protocol](https://modelcontextprotocol.io/)
-- [Bedrockagentcore gateway (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagentcore_gateway)
-- [Bedrockagentcore gateway target (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagentcore_gateway_target)
-- [Bedrockagentcore harness (registry.terraform.io)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagentcore_harness)
+- [aws_bedrockagentcore_gateway (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagentcore_gateway)
+- [aws_bedrockagentcore_gateway_target (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagentcore_gateway_target)
+- [aws_bedrockagentcore_harness (Terraform AWS provider)](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/bedrockagentcore_harness)
 
 ---
 [Back to the course index](../README.md)

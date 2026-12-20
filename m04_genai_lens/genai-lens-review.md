@@ -1,12 +1,12 @@
 # Review a workload with the Generative AI Lens
 
-This is the click-by-click guide for lecture M04, "Design before you build". The AWS Well-Architected Tool has no
+This is the click-by-click guide for the lecture "Designing GenAI Solutions". The AWS Well-Architected Tool has no
 extra charge. A review creates no billable resources.
 
 ## 1. Get the lens file
 
-Download `generative-ai-lens.json` from the AWS samples repository:
-<https://github.com/aws-samples/sample-well-architected-custom-lens/blob/main/generative-ai-lens/generative-ai-lens.json>
+The lens is the file `generative-ai-lens.json`, next to this guide. AWS publishes it under the MIT-0 license
+(copyright Amazon.com, Inc. or its affiliates); this is an unchanged copy from December 2026.
 
 The lens itself is documented here:
 <https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/generative-ai-lens.html>

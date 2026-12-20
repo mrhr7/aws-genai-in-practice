@@ -1,6 +1,6 @@
 # 9.6 Lab L14: Capstone: a Prompt Pipeline with a Quality Gate
 
-The capstone lab for lecture M28. Terraform builds a delivery pipeline for Ops Copilot's prompt with AWS CodePipeline and CodeBuild. Every change runs a quality gate first: Nova Micro answers our golden set with the new prompt, Nova Pro judges the answers, and the pipeline deploys the prompt only if the score passes. We ship a risky change, and watch the gate stop it.
+The capstone lab for the lecture "Capstone Architecture Review". Terraform builds a delivery pipeline for Ops Copilot's prompt with AWS CodePipeline and CodeBuild. Every change runs a quality gate first: Nova Micro answers our golden set with the new prompt, Nova Pro judges the answers, and the pipeline deploys the prompt only if the score passes. We ship a risky change, and watch the gate stop it.
 
 ## What you'll learn
 
@@ -12,7 +12,7 @@ The capstone lab for lecture M28. Terraform builds a delivery pipeline for Ops C
 
 **Exam focus:** AIP-C01 tasks 2.3 and 5.1  
 **Cost:** a few cents per run (CodeBuild minutes and judge tokens); destroyed at the end of the lab  
-**Hands-on:** Builds on lecture M28.
+**Hands-on:** Builds on the lecture "Capstone Architecture Review".
 
 ## Files
 
@@ -75,11 +75,11 @@ Clean up: `terraform destroy`.
 
 ## Official documentation
 
-- [Welcome (docs.aws.amazon.com)](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html)
-- [Action reference S3 (docs.aws.amazon.com)](https://docs.aws.amazon.com/codepipeline/latest/userguide/action-reference-S3.html)
-- [Action reference CodeBuild (docs.aws.amazon.com)](https://docs.aws.amazon.com/codepipeline/latest/userguide/action-reference-CodeBuild.html)
-- [Build spec ref (docs.aws.amazon.com)](https://docs.aws.amazon.com/codebuild/latest/userguide/build-spec-ref.html)
-- [Systems manager parameter store (docs.aws.amazon.com)](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html)
+- [What is AWS CodePipeline? - AWS CodePipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/welcome.html)
+- [Amazon S3 source action reference - AWS CodePipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/action-reference-S3.html)
+- [AWS CodeBuild build and test action reference - AWS CodePipeline](https://docs.aws.amazon.com/codepipeline/latest/userguide/action-reference-CodeBuild.html)
+- [Build specification reference for CodeBuild - AWS CodeBuild](https://docs.aws.amazon.com/codebuild/latest/userguide/build-spec-ref.html)
+- [AWS Systems Manager Parameter Store - AWS Systems Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html)
 - [Evaluate model performance using another LLM as a judge - Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/evaluation-judge.html)
 
 ---
