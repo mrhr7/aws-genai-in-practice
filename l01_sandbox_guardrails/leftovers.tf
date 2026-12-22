@@ -39,13 +39,19 @@ resource "aws_iam_role" "leftovers" {
   })
 }
 
-# least privilege: read tags, publish to one topic, write to one log group
+# least privilege: read tags, check that a tagged resource still exists, publish to one topic,
+# write to one log group
 resource "aws_iam_role_policy" "leftovers" {
   role = aws_iam_role.leftovers.id
   policy = jsonencode({
     Version = "2012-10-17"
     Statement = [
       { Effect = "Allow", Action = "tag:GetResources", Resource = "*" },
+      {
+        Effect   = "Allow"
+        Action   = ["bedrock:GetPrompt", "bedrock:GetFlow", "bedrock-agentcore:GetHarness"]
+        Resource = "*" # read-only: the tag index can list resources that were already deleted
+      },
       { Effect = "Allow", Action = "sns:Publish", Resource = aws_sns_topic.alerts.arn },
       {
         Effect   = "Allow"
